@@ -1,0 +1,247 @@
+:root {
+  --bg-main: #0f1117;
+  --bg-panel: #171a22;
+  --bg-panel-soft: #1f2430;
+  --border-dark: #2c3140;
+  --text-main: #f4f4f5;
+  --text-muted-dark: #b8bdca;
+  --accent: #7c8cff;
+  --accent-soft: rgba(124, 140, 255, 0.18);
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(124, 140, 255, 0.18), transparent 32rem),
+    linear-gradient(180deg, #11131a 0%, var(--bg-main) 45%, #0b0d12 100%);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+.navbar,
+.navbar.bg-light {
+  background: rgba(15, 17, 23, 0.94) !important;
+  border-bottom: 1px solid var(--border-dark);
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand,
+.navbar-light .navbar-brand,
+.navbar-light .navbar-nav .nav-link,
+.navbar .nav-link {
+  color: var(--text-main) !important;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.navbar-light .navbar-nav .nav-link.active,
+.navbar-light .navbar-nav .nav-link:hover {
+  color: #ffffff !important;
+}
+
+.navbar-toggler {
+  background: #ffffff;
+}
+
+.form-control,
+.form-select {
+  background: var(--bg-panel-soft);
+  border-color: var(--border-dark);
+  color: var(--text-main);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background: var(--bg-panel-soft);
+  border-color: var(--accent);
+  color: var(--text-main);
+  box-shadow: 0 0 0 0.2rem var(--accent-soft);
+}
+
+.form-control::placeholder {
+  color: #8d93a3;
+}
+
+.input-group-text {
+  background: #252b38;
+  border-color: var(--border-dark);
+  color: var(--text-main);
+}
+
+.hero-img {
+  height: 310px;
+  object-fit: cover;
+  filter: saturate(0.95) brightness(0.78);
+}
+
+.carousel-inner,
+.card,
+.modal-content,
+.admin-panel,
+.empty-state,
+.bg-white {
+  background: var(--bg-panel) !important;
+  border: 1px solid var(--border-dark) !important;
+  color: var(--text-main);
+}
+
+.card,
+.modal-content,
+.admin-panel,
+.empty-state {
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.28);
+}
+
+.modal-header,
+.modal-footer {
+  border-color: var(--border-dark);
+}
+
+.btn-close {
+  filter: invert(1) grayscale(100%);
+}
+
+.product-card {
+  min-height: 100%;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(124, 140, 255, 0.55) !important;
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.45);
+}
+
+.product-card img {
+  height: 240px;
+  object-fit: contain;
+  padding: 1rem;
+  background: #232838;
+}
+
+.cart-img {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+  background: #232838;
+}
+
+.table-product-img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  background: #232838;
+  border-radius: 6px;
+}
+
+.badge-cart {
+  min-width: 1.4rem;
+}
+
+.text-muted,
+.small.text-muted,
+.card-text.text-muted {
+  color: var(--text-muted-dark) !important;
+}
+
+.badge.text-bg-light {
+  background: #2b3244 !important;
+  color: #dbe1ff !important;
+}
+
+.table {
+  color: var(--text-main);
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--text-main);
+  --bs-table-border-color: var(--border-dark);
+}
+
+.table thead th {
+  color: #dbe1ff;
+  border-color: var(--border-dark);
+}
+
+.table td,
+.table th {
+  border-color: var(--border-dark);
+}
+
+.pagination .page-link {
+  background: var(--bg-panel);
+  border-color: var(--border-dark);
+  color: var(--text-main);
+}
+
+.pagination .page-item.active .page-link {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.pagination .page-item.disabled .page-link {
+  background: #141720;
+  border-color: var(--border-dark);
+  color: #666d7e;
+}
+
+.btn-primary,
+.btn-success {
+  border: none;
+}
+
+.btn-outline-primary {
+  color: #aeb8ff;
+  border-color: #6673dc;
+}
+
+.btn-outline-primary:hover {
+  background: #6673dc;
+  border-color: #6673dc;
+  color: #ffffff;
+}
+
+.btn-outline-secondary,
+.btn-outline-dark {
+  color: var(--text-main);
+  border-color: #666d7e;
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-dark:hover {
+  background: #2b3244;
+  border-color: #8d93a3;
+  color: #ffffff;
+}
+
+.btn-outline-success {
+  color: #79e0a3;
+  border-color: #3fbf72;
+}
+
+.btn-outline-success:hover {
+  background: #2fb86f;
+  color: #ffffff;
+}
+
+.btn-outline-danger {
+  color: #ff9ca7;
+  border-color: #e25a68;
+}
+
+.btn-outline-danger:hover {
+  background: #d83b4b;
+  color: #ffffff;
+}
+
+.alert-danger {
+  background: #3b1118;
+  border-color: #71202d;
+  color: #ffd6dc;
+}
+
+hr {
+  border-color: var(--border-dark);
+  opacity: 1;
+}

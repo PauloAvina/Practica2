@@ -1,0 +1,12 @@
+{
+  "name": "practica2-vinilos-frontend",
+  "version": "1.0.0",
+  "description": "Practica de Front-End funcional para e-commerce con fetch, DOM, sessionStorage y CRUD.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["ecommerce", "javascript", "frontend", "fetch", "dom"],
+  "author": "",
+  "license": "MIT"
+}

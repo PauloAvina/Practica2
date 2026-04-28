@@ -1,0 +1,110 @@
+[
+  {
+    "id": "vin-001",
+    "title": "P02054Az (Vol. III)",
+    "description": "White Vinyl",
+    "category": "Hip-Hop",
+    "price": 200,
+    "stock": 12,
+    "image": "https://m.media-amazon.com/images/I/51gQMsLSJEL._AC_SX385_.jpg"
+  },
+  {
+    "id": "vin-002",
+    "title": "ATP 12",
+    "description": "Edicion limitada",
+    "category": "Urbano",
+    "price": 200,
+    "stock": 8,
+    "image": "https://shop.roy600.com/cdn/shop/files/ATPVinilFront_Disco.png?v=1732731652&width=713"
+  },
+  {
+    "id": "vin-003",
+    "title": "Felicilandia",
+    "description": "2LP Vinyl",
+    "category": "Urbano",
+    "price": 200,
+    "stock": 9,
+    "image": "https://shop.alvarodiaz.com/cdn/shop/files/FteMockUp_Felicilandia_1000x1000_62ed7720-f974-4f09-8ebe-c7ae70613474.png?v=1730135095&width=800"
+  },
+  {
+    "id": "vin-004",
+    "title": "SAYONARA",
+    "description": "Finales alternos 10 pulgadas",
+    "category": "Urbano",
+    "price": 200,
+    "stock": 10,
+    "image": "https://shop.alvarodiaz.com/cdn/shop/files/Untitled_49.png?v=1763041338&width=800"
+  },
+  {
+    "id": "vin-005",
+    "title": "EL MADRILENO",
+    "description": "Vinyl",
+    "category": "Pop",
+    "price": 220,
+    "stock": 7,
+    "image": "https://m.media-amazon.com/images/I/81vt6ZZ9FmS._AC_SX385_.jpg"
+  },
+  {
+    "id": "vin-006",
+    "title": "Igor",
+    "description": "Vinyl",
+    "category": "Hip-Hop",
+    "price": 260,
+    "stock": 6,
+    "image": "https://m.media-amazon.com/images/I/81MJUW7iUaL._AC_SX385_.jpg"
+  },
+  {
+    "id": "vin-007",
+    "title": "Awaken, My Love!",
+    "description": "Vinyl",
+    "category": "Soul",
+    "price": 240,
+    "stock": 11,
+    "image": "https://m.media-amazon.com/images/I/81OJBDOp21L._AC_SX385_.jpg"
+  },
+  {
+    "id": "vin-008",
+    "title": "Madvillainy",
+    "description": "Vinyl",
+    "category": "Hip-Hop",
+    "price": 230,
+    "stock": 5,
+    "image": "https://m.media-amazon.com/images/I/71VzZ2n8ESL._AC_SX385_.jpg"
+  },
+  {
+    "id": "vin-009",
+    "title": "Wasteland",
+    "description": "2LP Vinyl",
+    "category": "R&B",
+    "price": 250,
+    "stock": 9,
+    "image": "https://m.media-amazon.com/images/I/41i+0a2Ij5L._AC_SX522_.jpg"
+  },
+  {
+    "id": "vin-010",
+    "title": "Circles",
+    "description": "Vinyl",
+    "category": "Rap",
+    "price": 210,
+    "stock": 14,
+    "image": "https://m.media-amazon.com/images/I/61ON2YOQPUL._AC_SX385_.jpg"
+  },
+  {
+    "id": "vin-011",
+    "title": "Thriller",
+    "description": "Classic Vinyl",
+    "category": "Pop",
+    "price": 280,
+    "stock": 4,
+    "image": "https://m.media-amazon.com/images/I/81ogsUqshzL._AC_SL1500_.jpg"
+  },
+  {
+    "id": "vin-012",
+    "title": "CTRL Sza",
+    "description": "2LP Vinyl",
+    "category": "Electronic",
+    "price": 300,
+    "stock": 3,
+    "image": "https://m.media-amazon.com/images/I/919mjPlygnL._AC_SX342_.jpg"
+  }
+]
